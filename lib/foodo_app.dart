@@ -12,6 +12,11 @@ class FoodoApp extends StatelessWidget {
   
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
+      home: const Scaffold(
+        body: Center(
+          child: Text('Foodo App'),
+        ),
+      ),
     );
   }
 }
