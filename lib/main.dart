@@ -1,9 +1,7 @@
-
 import 'package:flutter/material.dart';
 import 'package:foodo/foodo_app.dart';
 
-
-void main() async{
+void main() async {
   // SystemChrome.setSystemUIOverlayStyle(const SystemUiOverlayStyle(
   //   statusBarColor: Colors.white,
   //   statusBarIconBrightness:
@@ -11,9 +9,4 @@ void main() async{
   // ));
 
   runApp(const FoodoApp());
-
 }
-
-
-
-
